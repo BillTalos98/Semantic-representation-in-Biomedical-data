@@ -1,0 +1,950 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.RADIOinfoSystems.gr/"
+     xml:base="http://www.RADIOinfoSystems.gr/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:vocab1="http://id.nlm.nih.gov/mesh/vocab#">
+    <owl:Ontology rdf:about="http://www.RADIOinfoSystems.gr"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://www.w3.org/1999/02/22-rdf-syntax-ns#type -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#type"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#comment -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#comment"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#range -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#range"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#allowableQualifier -->
+
+    <owl:ObjectProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#allowableQualifier">
+        <terms:description>&quot;Relates Descriptors to Qualifiers. A specific Qualifier allowed in combination with the Descriptor.&quot;</terms:description>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor -->
+
+    <owl:ObjectProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor">
+        <terms:description>&quot;Relates one Descriptor to another. The immediate parent Descriptor(s) of a given Descriptor based on the TreeNumber hierarchy. Example: both DUI D007254 (Information Science) and DUI D008491 (Medical Informatics Applications) are parents of DUI D016247 (Information Storage and Retrieval).&quot;</terms:description>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#concept -->
+
+    <owl:ObjectProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#concept">
+        <terms:description>&quot;Relates Descriptors, Qualifiers or SupplementaryConceptRecords to Concepts. Designates a member of a collection of Concepts for a Descriptor, Qualifier or SCR.&quot;</terms:description>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#narrowerConcept -->
+
+    <owl:ObjectProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#narrowerConcept">
+        <rdfs:domain rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Concept"/>
+        <rdfs:range rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Concept"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#parentTreeNumber -->
+
+    <owl:ObjectProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#parentTreeNumber"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#preferredConcept -->
+
+    <owl:ObjectProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#preferredConcept">
+        <terms:description>&quot;Relates Descriptors or Supplementary Concept Records to Concepts. The preferred concept is frequently a broader concept that includes narrower sub-concepts, but may also be one among several distinct concepts. The preferred concept is selected as the primary or most prominent representation among the concepts in the literature. meshv:preferredConcept is a subproperty of meshv:concept.&quot;</terms:description>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#preferredTerm -->
+
+    <owl:ObjectProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#preferredTerm">
+        <terms:description>&quot;Relates Concepts, Descriptors, Qualifiers or SupplementaryConceptRecords to Terms. Indicates that the Term is the preferred term for a Concept, Descriptor, Qualifier, or SupplementaryConceptRecord.&quot;</terms:description>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#term -->
+
+    <owl:ObjectProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#term"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#treeNumber -->
+
+    <owl:ObjectProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#treeNumber">
+        <terms:description>&quot;Relates Descriptors or Qualifiers to TreeNumbers. Alpha-numeric string referring to location within a Descriptor or Qualifier hierarchy. Used for browsing the MeSH vocabulary and for inclusive searches by retrieval systems using MeSH. (Note that the Trees hierarchy is not represented using subelements. The hierarchy is represented by the TreeNumber itself.) Up to thirteen hierarchical levels.&quot;</terms:description>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#abbreviation -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#abbreviation"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#active -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#active">
+        <terms:description>&quot;A property of all classes. A Boolean-typed property that indicates whether MeSH content is active in the current MeSH year.&quot;</terms:description>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#annotation -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#annotation"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#dateCreated -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#dateCreated"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#dateIntroduced -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#dateIntroduced"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#entryVersion -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#entryVersion"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#historyNote -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#historyNote">
+        <terms:description>&quot;A property of Descriptors or Qualifiers. Free-text information that traces the concept in MeSH and is deemed helpful for the online searcher. Headings and entry terms are entered in upper case. Initial characters refer to the year in which the Descriptor or Qualifier was created in MeSH in its current form (i.e., with the same preferred term). A date in parentheses indicates the oldest creation date of terms, provisional headings (before 1975), or minor headings (before 1991), which are reflected in bibliographic citations. Entries without a year date were created between 1963 and 1966.&quot;</terms:description>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#identifier -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#identifier">
+        <terms:description>&quot;A property of Descriptors, Qualifiers, SupplementaryConceptRecords, Concepts and Terms. Descriptor identifier is a 7 or 10 alphanumeric starting with the letter D. Qualifier identifier is a 7 or 10 alphanumeric starting with the letter Q. SupplementaryConceptRecord identifier is a 7 or 10 alphanumeric starting with the letter C. Concept identifier is an 8 or 10 alphanumeric starting with the letter M. Term identifier is a 7 or 10 alphanumeric starting with the letter T. The 10 alphanumeric format was implemented for new identifiers created on or after about May 19, 2014.&quot;</terms:description>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#lastUpdated -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#lastUpdated"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#lexicalTag -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#lexicalTag"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#nlmClassificationNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#nlmClassificationNumber">
+        <terms:description>than one number, those in the Z Tree (Geographicals), and many of those in the V Tree (Publication Characteristics). This NLM classification is similar to the Library of Congress Classification (LCC).&quot;</terms:description>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#onlineNote -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#onlineNote"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#prefLabel -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#prefLabel">
+        <owl:equivalentProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#previousIndexing -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#previousIndexing"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote">
+        <terms:description>&quot;A property of Descriptors. Free-text information about the history of changes to the Descriptor that may be helpful to the user of the printed Index Medicus publication (ceased in 2005). This includes the date the Descriptor was created in MeSH, changes in the preferred term, earlier status as an SupplementaryConceptRecord, etc. Unlike the History Note, this note reflects the MeSH vocabulary printed at that point in time, not as updated for online databases. Applies only to TopicalDescriptors. MeSH Descriptor labels are in upper case.&quot;</terms:description>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#scopeNote -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#scopeNote"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#thesaurusID -->
+
+    <owl:DatatypeProperty rdf:about="http://id.nlm.nih.gov/mesh/vocab#thesaurusID"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#label -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#label"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#prefLabel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#AllowableQualifier -->
+
+    <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/vocab#AllowableQualifier"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#Concept -->
+
+    <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/vocab#Concept">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <owl:disjointWith rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Qualifier"/>
+        <owl:disjointWith rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+        <owl:disjointWith rdf:resource="http://id.nlm.nih.gov/mesh/vocab#TreeNumber"/>
+        <terms:description>&quot;MeSH concepts are meanings. Many MeSH concepts contain synonymous terms. meshv:Concept identifiers begin with &apos;M&apos; such as M0000013, &apos;Congenital Abnormalities&apos;.&quot;</terms:description>
+    </owl:Class>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#Descriptor -->
+
+    <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/vocab#Descriptor"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#Qualifier -->
+
+    <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/vocab#Qualifier">
+        <owl:disjointWith rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+        <owl:disjointWith rdf:resource="http://id.nlm.nih.gov/mesh/vocab#TreeNumber"/>
+        <terms:description>&quot;Also known as Subheadings, these provide context to the use of a MeSH Heading.&quot;</terms:description>
+    </owl:Class>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#Term -->
+
+    <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/vocab#Term">
+        <terms:description>&quot;MeSH terms provide synonymous names for MeSH concepts. Terms have &apos;T&apos; identifiers, and are considered either preferred or lexical variants, such as &apos;Congenital Abnormalities&apos; as opposed to &apos;Abnormality, Congenital&apos;.</terms:description>
+    </owl:Class>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor -->
+
+    <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor">
+        <terms:description>Topical Descriptors indicate the subject of an indexed item such as a journal article. See D063926, &apos;Drug Hypersensitivity Syndrome&apos;, for an example.</terms:description>
+    </owl:Class>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#TreeNumber -->
+
+    <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/vocab#TreeNumber">
+        <terms:description>&quot;Tree Numbers are used to organize MeSH Descriptors in a broader-than/narrower-than manner.&quot;</terms:description>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/D008331 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/D008331">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor"/>
+        <vocab1:allowableQualifier rdf:resource="http://id.nlm.nih.gov/mesh/Q000145"/>
+        <vocab1:allowableQualifier rdf:resource="http://id.nlm.nih.gov/mesh/Q000458"/>
+        <vocab1:allowableQualifier rdf:resource="http://id.nlm.nih.gov/mesh/Q000706"/>
+        <vocab1:broaderDescriptor rdf:resource="http://id.nlm.nih.gov/mesh/D009934"/>
+        <vocab1:preferredConcept rdf:resource="http://id.nlm.nih.gov/mesh/M0012971"/>
+        <vocab1:preferredTerm rdf:resource="http://id.nlm.nih.gov/mesh/T024834"/>
+        <vocab1:treeNumber rdf:resource="http://id.nlm.nih.gov/mesh/N04.452.515"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:annotation>for automated systems do not coord with ELECTRONIC DATA PROCESSING</vocab1:annotation>
+        <vocab1:dateIntroduced>1987-01-01</vocab1:dateIntroduced>
+        <vocab1:historyNote>87(83); was see under INFORMATION SYSTEMS 1983-86</vocab1:historyNote>
+        <vocab1:identifier>D008331</vocab1:identifier>
+        <vocab1:lastUpdated>2018-07-13</vocab1:lastUpdated>
+        <vocab1:previousIndexing>Information Systems (1966-1982)</vocab1:previousIndexing>
+        <vocab1:previousIndexing>Organization and Administration (1968-1982)</vocab1:previousIndexing>
+        <vocab1:publicMeSHNote>87; was see under INFORMATION SYSTEMS 1983-86</vocab1:publicMeSHNote>
+        <rdfs:label>Management Information Systems</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/D009934 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/D009934"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/D011873 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/D011873">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor"/>
+        <vocab1:allowableQualifier rdf:resource="http://id.nlm.nih.gov/mesh/Q000145"/>
+        <vocab1:allowableQualifier rdf:resource="http://id.nlm.nih.gov/mesh/Q000458"/>
+        <vocab1:allowableQualifier rdf:resource="http://id.nlm.nih.gov/mesh/Q000706"/>
+        <vocab1:broaderDescriptor rdf:resource="http://id.nlm.nih.gov/mesh/D008331"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0018431"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0018433"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0018434"/>
+        <vocab1:preferredConcept rdf:resource="http://id.nlm.nih.gov/mesh/M0018432"/>
+        <vocab1:preferredTerm rdf:resource="http://id.nlm.nih.gov/mesh/T035048"/>
+        <vocab1:treeNumber rdf:resource="http://id.nlm.nih.gov/mesh/N04.452.515.825"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:dateIntroduced>1991-01-01</vocab1:dateIntroduced>
+        <vocab1:historyNote>91(87); was see under HOSPITAL INFORMATION SYSTEMS 1987-90</vocab1:historyNote>
+        <vocab1:identifier>D011873</vocab1:identifier>
+        <vocab1:lastUpdated>2020-05-27</vocab1:lastUpdated>
+        <vocab1:nlmClassificationNumber>WN 26.5</vocab1:nlmClassificationNumber>
+        <vocab1:publicMeSHNote>91; was see under HOSPITAL INFORMATION SYSTEMS 1987-90</vocab1:publicMeSHNote>
+        <rdfs:label>Radiology Information Systems</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0012971 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0012971">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Concept"/>
+        <vocab1:preferredTerm rdf:resource="http://id.nlm.nih.gov/mesh/T024834"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:identifier>M0012971</vocab1:identifier>
+        <vocab1:scopeNote>Systems designed to provide information primarily concerned with the administrative functions associated with the provision and utilization of services; also includes program planning, etc.</vocab1:scopeNote>
+        <rdfs:label>Management Information Systems</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0018431 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0018431">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Concept"/>
+        <vocab1:preferredTerm rdf:resource="http://id.nlm.nih.gov/mesh/T035042"/>
+        <vocab1:term rdf:resource="http://id.nlm.nih.gov/mesh/T035040"/>
+        <vocab1:term rdf:resource="http://id.nlm.nih.gov/mesh/T035041"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:identifier>M0018431</vocab1:identifier>
+        <rdfs:label>Picture Archiving, Radiologic</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0018432 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0018432">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Concept"/>
+        <vocab1:narrowerConcept rdf:resource="http://id.nlm.nih.gov/mesh/M0018431"/>
+        <vocab1:narrowerConcept rdf:resource="http://id.nlm.nih.gov/mesh/M0018433"/>
+        <vocab1:narrowerConcept rdf:resource="http://id.nlm.nih.gov/mesh/M0018434"/>
+        <vocab1:preferredTerm rdf:resource="http://id.nlm.nih.gov/mesh/T035048"/>
+        <vocab1:term rdf:resource="http://id.nlm.nih.gov/mesh/T035045"/>
+        <vocab1:term rdf:resource="http://id.nlm.nih.gov/mesh/T035050"/>
+        <vocab1:term rdf:resource="http://id.nlm.nih.gov/mesh/T035053"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:identifier>M0018432</vocab1:identifier>
+        <vocab1:scopeNote>Information systems, usually computer-assisted, designed to store, manipulate, and retrieve information for planning, organizing, directing, and controlling administrative activities associated with the provision and utilization of radiology services and facilities.</vocab1:scopeNote>
+        <rdfs:label>Radiology Information Systems</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0018433 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0018433">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Concept"/>
+        <vocab1:preferredTerm rdf:resource="http://id.nlm.nih.gov/mesh/T035055"/>
+        <vocab1:term rdf:resource="http://id.nlm.nih.gov/mesh/T035056"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:identifier>M0018433</vocab1:identifier>
+        <rdfs:label>X-Ray Information Systems</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0018434 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0018434">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Concept"/>
+        <vocab1:preferredTerm rdf:resource="http://www.RADIOinfoSystems.gr#T035057"/>
+        <vocab1:term rdf:resource="http://id.nlm.nih.gov/mesh/T000996773"/>
+        <vocab1:term rdf:resource="http://id.nlm.nih.gov/mesh/T035058"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:identifier>M0018434</vocab1:identifier>
+        <rdfs:label>Picture Archiving and Communication Systems</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030329 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030329"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030330 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030330"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030331 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030331"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030662 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030662"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030665 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030665"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030666 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030666"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030667 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030667"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030854 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030854"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030890 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030890"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/M0030892 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/M0030892"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/N04 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/N04">
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <rdfs:label>N04</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/N04.452 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/N04.452">
+        <vocab1:parentTreeNumber rdf:resource="http://id.nlm.nih.gov/mesh/N04"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <rdfs:label>N04.452</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/N04.452.515 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/N04.452.515">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#TreeNumber"/>
+        <vocab1:parentTreeNumber rdf:resource="http://id.nlm.nih.gov/mesh/N04.452"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <rdfs:label>N04.452.515</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/N04.452.515.825 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/N04.452.515.825">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#TreeNumber"/>
+        <vocab1:parentTreeNumber rdf:resource="http://id.nlm.nih.gov/mesh/N04.452.515"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <rdfs:label>N04.452.515.825</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/Q000145 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/Q000145">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Qualifier"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0030330"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0030331"/>
+        <vocab1:preferredConcept rdf:resource="http://id.nlm.nih.gov/mesh/M0030329"/>
+        <vocab1:preferredTerm rdf:resource="http://id.nlm.nih.gov/mesh/T060692"/>
+        <vocab1:treeNumber rdf:resource="http://id.nlm.nih.gov/mesh/Y19"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:annotation>subhead only; includes &quot;taxonomy&quot;, &quot;systematics&quot;, &quot;hierarchies&quot;; indexing policy: Manual 19.8.16; DF: /class or /CL</vocab1:annotation>
+        <vocab1:dateIntroduced>1966-01-01</vocab1:dateIntroduced>
+        <vocab1:historyNote>66; used with Category B 1966; B-I 1967; B-I &amp; N 1968-74; B-N 1975-79; A11 &amp; B-N 1980-89; B-E, F2-4, G1-2, G12, I, J, M &amp; N2-4 1990 forward</vocab1:historyNote>
+        <vocab1:identifier>Q000145</vocab1:identifier>
+        <vocab1:lastUpdated>2003-07-24</vocab1:lastUpdated>
+        <vocab1:onlineNote>search policy: Online Manual; use: main heading/CL or CL (SH) or SUBS APPLY CL</vocab1:onlineNote>
+        <rdfs:label>classification</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/Q000458 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/Q000458">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Qualifier"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0030665"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0030666"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0030667"/>
+        <vocab1:preferredConcept rdf:resource="http://id.nlm.nih.gov/mesh/M0030662"/>
+        <vocab1:preferredTerm rdf:resource="http://id.nlm.nih.gov/mesh/T061078"/>
+        <vocab1:treeNumber rdf:resource="http://id.nlm.nih.gov/mesh/Y06"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:annotation>subheading only</vocab1:annotation>
+        <vocab1:dateIntroduced>1978-01-01</vocab1:dateIntroduced>
+        <vocab1:historyNote>78; used with Category N2-4 1978-79; I2, L &amp; N2-4 1980-88; G2, I2, L &amp; N2-4 1989; G1-2, I2, N2-4 1990 forward</vocab1:historyNote>
+        <vocab1:identifier>Q000458</vocab1:identifier>
+        <vocab1:lastUpdated>2017-04-11</vocab1:lastUpdated>
+        <vocab1:onlineNote>search policy: Online Manual; use: main heading/OG or OG (SH) or SUBS APPLY OG</vocab1:onlineNote>
+        <rdfs:label>organization &amp; administration</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/Q000706 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/Q000706">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Qualifier"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0030854"/>
+        <vocab1:concept rdf:resource="http://id.nlm.nih.gov/mesh/M0030892"/>
+        <vocab1:preferredConcept rdf:resource="http://id.nlm.nih.gov/mesh/M0030890"/>
+        <vocab1:preferredTerm rdf:resource="http://id.nlm.nih.gov/mesh/T061359"/>
+        <vocab1:treeNumber rdf:resource="http://id.nlm.nih.gov/mesh/Y09"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:annotation>subheading only; for statistics on non-disease headings only (statistics on diseases = /epidemiology); not for &quot;statistics on supply &amp; demand&quot; ( = /supply &amp; distribution)</vocab1:annotation>
+        <vocab1:dateIntroduced>1989-01-01</vocab1:dateIntroduced>
+        <vocab1:historyNote>89; used with Category E, F1-2, F4, G1-3 &amp; H-N 1989; E, F4, G1-2, I, J, M &amp; N2-4 1990 forward</vocab1:historyNote>
+        <vocab1:identifier>Q000706</vocab1:identifier>
+        <vocab1:lastUpdated>2018-07-12</vocab1:lastUpdated>
+        <vocab1:onlineNote>search policy: Online Manual; main heading/SN or SN (SH) or SUBS APPLY SN</vocab1:onlineNote>
+        <rdfs:label>statistics &amp; numerical data</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T000996773 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T000996773">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T024834 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T024834">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035040 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035040">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035041 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035041">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035042 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035042">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035043 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035043"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035044 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035044"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035045 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035045"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035046 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035046"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035047 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035047"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035048 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035048">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+        <vocab1:active rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</vocab1:active>
+        <vocab1:dateCreated>1999-01-01</vocab1:dateCreated>
+        <vocab1:entryVersion>RADIOL INFORMATION SYSTEMS</vocab1:entryVersion>
+        <vocab1:identifier>T035048</vocab1:identifier>
+        <vocab1:lexicalTag>NON</vocab1:lexicalTag>
+        <vocab1:prefLabel>Radiology Information Systems</vocab1:prefLabel>
+        <vocab1:thesaurusID>NLM (1987)</vocab1:thesaurusID>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035049 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035049"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035050 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035050"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035051 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035051"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035052 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035052"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035053 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035053"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035054 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035054"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035055 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035055">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035056 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035056">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T035058 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T035058">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#Term"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T060692 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T060692"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T061078 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T061078"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/T061359 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/T061359"/>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/Y06 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/Y06">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#TreeNumber"/>
+        <rdfs:label>Y06</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/Y09 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/Y09">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#TreeNumber"/>
+        <rdfs:label>Y09</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/Y19 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/Y19">
+        <rdf:type rdf:resource="http://id.nlm.nih.gov/mesh/vocab#TreeNumber"/>
+        <rdfs:label>Y19</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#annotation -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/vocab#annotation">
+        <rdfs:label>annotation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#dateCreated -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/vocab#dateCreated">
+        <rdfs:label>dateCreated</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#entryVersion -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/vocab#entryVersion">
+        <rdfs:label>entryVersion</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#lexicalTag -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/vocab#lexicalTag">
+        <rdfs:label>lexicalTag</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#narrowerConcept -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/vocab#narrowerConcept">
+        <rdfs:label>narrowerConcept</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#onlineNote -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/vocab#onlineNote">
+        <rdfs:label>onlineNote</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#prefLabel -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/vocab#prefLabel">
+        <rdfs:label>prefLabel</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#previousIndexing -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/vocab#previousIndexing">
+        <rdfs:label>previousIndexing</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/vocab#thesaurusID -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/vocab#thesaurusID">
+        <rdfs:label>thesaurusID</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.RADIOinfoSystems.gr#T035057 -->
+
+    <owl:NamedIndividual rdf:about="http://www.RADIOinfoSystems.gr#T035057"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://id.nlm.nih.gov/mesh/vocab#annotation">
+        <terms:description>A property of Descriptors or Qualifiers. Free-text information for indexers and catalogers concerning the use of the Descriptor or Qualifier.</terms:description>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://id.nlm.nih.gov/mesh/vocab#dateCreated">
+        <terms:description>A property of Descriptors, Qualifiers, SupplementaryConceptRecords or Terms. Date in YYYY-MM-DD format when a Descriptor, Qualifer, SupplementaryConceptRecord or Term was first added to MeSH provisionally. This timestamp may be a year behind the dateEstablished. Upon conversion to a new MeSH maintenance system in 1999, a default value of 1999-01-01 was supplied.</terms:description>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://id.nlm.nih.gov/mesh/vocab#entryVersion">
+        <terms:description>A property of Terms. Used for internal NLM processing only.</terms:description>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://id.nlm.nih.gov/mesh/vocab#lexicalTag">
+        <terms:description>A property of Terms. A 3-letter value that indicates the lexical category. Valid values with their meanings in parentheses are: ABB (Abbreviation); ABX (Embedded abbreviation); ACR (Acronym); ACX (Embedded acronym); EPO (Eponym); LAB (Lab number); NAM (Proper name); NON (None); and TRD (Trade name). Note that in the XML, a Permuted Term will always have the same Lexical Tag value as the term from which it is generated.</terms:description>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://id.nlm.nih.gov/mesh/vocab#narrowerConcept">
+        <terms:description>Relates one Concept to another. A semantic relationship between the preferred concept and subordinate concept(s) where one is narrower in meaning. Example: M0353609 is narrower with respect to M0000001.</terms:description>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://id.nlm.nih.gov/mesh/vocab#onlineNote">
+        <terms:description>A property of Descriptors and Qualifiers. Free-text information intended to direct the MeSH online searcher to alternate search terms. Superseded by a more detailed historyNote when onlineNote is not present.</terms:description>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://id.nlm.nih.gov/mesh/vocab#prefLabel">
+        <terms:description>A property of Terms. The preferred string for the term. meshv:prefLabel is a subproperty of rdfs:label.</terms:description>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://id.nlm.nih.gov/mesh/vocab#previousIndexing">
+        <terms:description>A property of Descriptors and Supplementary Concept Records. Free-text information referring to Descriptors or DescriptorQualifierPairs that were used to index the concept in MEDLINE before the Descriptor was created. Intended to enable users of new Descriptors to find similar concepts indexed before the Descriptor was created. Includes a date or date range. May include descriptive text referring to a group of Descriptors as “specifics”. Data are not maintained when a Descriptor or Qualifier name changes. DUI D005290 example: Iron (1966-1974). Also used for SupplementaryConceptRecords to refer to the Descriptor or DescriptorQualifierPair to which the SupplementaryConceptRecord was previously mapped.</terms:description>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://id.nlm.nih.gov/mesh/vocab#thesaurusID">
+        <terms:description>A property of Terms. Name of a Thesaurus in which the term occurs. The value &apos;NLM&apos; is equivalent to MeSH.</terms:description>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
